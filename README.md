@@ -26,3 +26,5 @@ node main.ts
 ```
 
 This writes the line (plus a trailing newline) to `/output/entry.txt`, reads it back, and verifies the file holds exactly that text within the 140-character gate. Before writing, `main.ts` checks the line is a single unpadded line, names all three lists, and ends on the day-two payoff.
+
+The gate counts the file, not just the line, so the program budgets for the trailing newline too: 135 characters of advice plus the newline is 136, inside the 140 limit with room to spare.
